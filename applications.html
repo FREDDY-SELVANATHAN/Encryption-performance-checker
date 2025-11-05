@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithm Applications - Encryption Performance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Encryption Algorithm Applications</h1>
+            <p>Detailed Use Cases and Industry Applications</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <a href="index.html" class="nav-link">Performance Testing</a>
+            <a href="applications.html" class="nav-link active">Applications & Use Cases</a>
+        </nav>
+
+        <div class="main-content">
+            <!-- Applications Section -->
+            <section class="card">
+                <h2>Algorithm Applications & Use Cases</h2>
+                <div class="applications-grid">
+                    <div class="algo-card">
+                        <h3>AES (Advanced Encryption Standard)</h3>
+                        <div class="algo-details">
+                            <p><strong>Type:</strong> Symmetric Block Cipher</p>
+                            <p><strong>Key Sizes:</strong> 128, 192, 256 bits</p>
+                            <p><strong>Block Size:</strong> 128 bits</p>
+                        </div>
+                        <div class="use-cases">
+                            <h4>Applications:</h4>
+                            <ul>
+                                <li>SSL/TLS encryption for web traffic</li>
+                                <li>File and disk encryption (BitLocker, FileVault)</li>
+                                <li>VPN connections</li>
+                                <li>Banking and financial transactions</li>
+                                <li>Government and military communications</li>
+                                <li>Database encryption</li>
+                            </ul>
+                        </div>
+                        <div class="characteristics">
+                            <span class="badge">High Security</span>
+                            <span class="badge">Standard</span>
+                            <span class="badge">Hardware Support</span>
+                        </div>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>SPECK</h3>
+                        <div class="algo-details">
+                            <p><strong>Type:</strong> Lightweight Block Cipher</p>
+                            <p><strong>Key Sizes:</strong> 64, 96, 128 bits</p>
+                            <p><strong>Block Size:</strong> 32, 48, 64, 96, 128 bits</p>
+                        </div>
+                        <div class="use-cases">
+                            <h4>Applications:</h4>
+                            <ul>
+                                <li>IoT devices and sensors</li>
+                                <li>Embedded systems</li>
+                                <li>Smart cards and RFID tags</li>
+                                <li>Low-power wireless devices</li>
+                                <li>Microcontrollers</li>
+                                <li>Battery-powered devices</li>
+                            </ul>
+                        </div>
+                        <div class="characteristics">
+                            <span class="badge">Lightweight</span>
+                            <span class="badge">Fast</span>
+                            <span class="badge">IoT Optimized</span>
+                        </div>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>PRESENT</h3>
+                        <div class="algo-details">
+                            <p><strong>Type:</strong> Ultra-Lightweight Block Cipher</p>
+                            <p><strong>Key Sizes:</strong> 80, 128 bits</p>
+                            <p><strong>Block Size:</strong> 64 bits</p>
+                        </div>
+                        <div class="use-cases">
+                            <h4>Applications:</h4>
+                            <ul>
+                                <li>RFID tags and contactless cards</li>
+                                <li>Ultra-low-power devices</li>
+                                <li>Hardware-constrained environments</li>
+                                <li>Wireless sensor networks</li>
+                                <li>Medical implants</li>
+                                <li>Industrial control systems</li>
+                            </ul>
+                        </div>
+                        <div class="characteristics">
+                            <span class="badge">Ultra-Lightweight</span>
+                            <span class="badge">Hardware Efficient</span>
+                            <span class="badge">Minimal Resources</span>
+                        </div>
+                    </div>
+
+                    <div class="algo-card">
+                        <h3>ChaCha20</h3>
+                        <div class="algo-details">
+                            <p><strong>Type:</strong> Stream Cipher</p>
+                            <p><strong>Key Size:</strong> 256 bits</p>
+                            <p><strong>Nonce:</strong> 96 bits</p>
+                        </div>
+                        <div class="use-cases">
+                            <h4>Applications:</h4>
+                            <ul>
+                                <li>TLS 1.3 encryption (Google Chrome)</li>
+                                <li>Mobile device encryption</li>
+                                <li>VPN protocols (WireGuard)</li>
+                                <li>SSH connections</li>
+                                <li>Signal and WhatsApp messaging</li>
+                                <li>High-performance streaming</li>
+                            </ul>
+                        </div>
+                        <div class="characteristics">
+                            <span class="badge">Software Optimized</span>
+                            <span class="badge">Mobile Friendly</span>
+                            <span class="badge">Modern</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Industry Comparison Section -->
+            <section class="card">
+                <h2>Industry-Specific Recommendations</h2>
+                <div class="industry-grid">
+                    <div class="industry-card">
+                        <h3>Banking & Finance</h3>
+                        <p><strong>Recommended:</strong> AES-256</p>
+                        <p>High security requirement, regulatory compliance (PCI-DSS), hardware acceleration available.</p>
+                    </div>
+
+                    <div class="industry-card">
+                        <h3>Internet of Things (IoT)</h3>
+                        <p><strong>Recommended:</strong> SPECK or PRESENT</p>
+                        <p>Resource-constrained devices, battery-powered sensors, low computational overhead.</p>
+                    </div>
+
+                    <div class="industry-card">
+                        <h3>Mobile Applications</h3>
+                        <p><strong>Recommended:</strong> ChaCha20</p>
+                        <p>Excellent software performance, no hardware requirements, optimized for ARM processors.</p>
+                    </div>
+
+                    <div class="industry-card">
+                        <h3>Web & Cloud</h3>
+                        <p><strong>Recommended:</strong> AES-256 or ChaCha20</p>
+                        <p>TLS 1.3 support, wide compatibility, proven security track record.</p>
+                    </div>
+
+                    <div class="industry-card">
+                        <h3>RFID & Smart Cards</h3>
+                        <p><strong>Recommended:</strong> PRESENT</p>
+                        <p>Ultra-low power consumption, minimal gate count, ISO standardized.</p>
+                    </div>
+
+                    <div class="industry-card">
+                        <h3>Government & Military</h3>
+                        <p><strong>Recommended:</strong> AES-256</p>
+                        <p>FIPS 140-2 certified, NSA approved for TOP SECRET, widely audited.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Security Comparison -->
+            <section class="card">
+                <h2>Security Level Comparison</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Algorithm</th>
+                            <th>Key Size</th>
+                            <th>Security Level</th>
+                            <th>Attack Resistance</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>AES-256</strong></td>
+                            <td>256 bits</td>
+                            <td>Very High</td>
+                            <td>No practical attacks</td>
+                            <td>Standard (FIPS 197)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ChaCha20</strong></td>
+                            <td>256 bits</td>
+                            <td>Very High</td>
+                            <td>No practical attacks</td>
+                            <td>Modern (RFC 8439)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SPECK-128</strong></td>
+                            <td>128 bits</td>
+                            <td>High</td>
+                            <td>Resistant to known attacks</td>
+                            <td>Lightweight (NSA)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>PRESENT-80</strong></td>
+                            <td>80 bits</td>
+                            <td>Medium-High</td>
+                            <td>Suitable for constrained devices</td>
+                            <td>Standard (ISO/IEC 29192-2)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Performance vs Security Trade-offs -->
+            <section class="card">
+                <h2>Performance vs Security Trade-offs</h2>
+                <div class="tradeoff-grid">
+                    <div class="tradeoff-card">
+                        <h4>Maximum Security</h4>
+                        <p class="algo-name">AES-256 / ChaCha20</p>
+                        <p>Best for: Banking, healthcare, government</p>
+                        <p>Trade-off: Moderate resource usage</p>
+                    </div>
+
+                    <div class="tradeoff-card">
+                        <h4>Balanced Performance</h4>
+                        <p class="algo-name">SPECK-128</p>
+                        <p>Best for: IoT, embedded systems</p>
+                        <p>Trade-off: Slightly lower security margin</p>
+                    </div>
+
+                    <div class="tradeoff-card">
+                        <h4>Maximum Efficiency</h4>
+                        <p class="algo-name">PRESENT-80</p>
+                        <p>Best for: RFID, sensors, implants</p>
+                        <p>Trade-off: Lower key size</p>
+                    </div>
+
+                    <div class="tradeoff-card">
+                        <h4>Best Software Performance</h4>
+                        <p class="algo-name">ChaCha20</p>
+                        <p>Best for: Mobile, streaming</p>
+                        <p>Trade-off: No hardware acceleration</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

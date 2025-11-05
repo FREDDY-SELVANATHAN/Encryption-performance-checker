@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encryption Algorithm Performance Comparison</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Encryption Algorithm Performance Analysis</h1>
+            <p>Compare AES, SPECK, PRESENT, and ChaCha20</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <a href="index.html" class="nav-link active">Performance Testing</a>
+            <a href="applications.html" class="nav-link">Applications & Use Cases</a>
+        </nav>
+
+        <div class="main-content">
+            <!-- Input Section -->
+            <section class="card">
+                <h2>Test Configuration</h2>
+                <div class="input-group">
+                    <label for="plaintext">Plaintext Message:</label>
+                    <textarea id="plaintext" rows="4" placeholder="Enter text to encrypt..."></textarea>
+                </div>
+                
+                <div class="input-group">
+                    <label for="iterations">Number of Iterations:</label>
+                    <input type="number" id="iterations" vallue="" placeholder="Enter no.of iterations..." min="1" max="10000">
+                    <small style="color: #64748b;">Tip: Use 10 iterations for fastest testing</small>
+                </div>
+
+                <button id="runTestBtn" class="btn-primary">Run Performance Test</button>
+            </section>
+
+            <!-- Results Section -->
+            <section class="card">
+                <h2>Performance Results</h2>
+                <div id="resultsContainer">
+                    <p class="placeholder">Run the test to see performance metrics...</p>
+                </div>
+                <div id="chartContainer" style="display: none;">
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Comparison Section -->
+            <section class="card">
+                <h2>Algorithm Comparison</h2>
+                <div id="comparisonTable">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Algorithm</th>
+                                <th>Avg Time (ms)</th>
+                                <th>Throughput (MB/s)</th>
+                                <th>Memory Usage</th>
+                                <th>Security Level</th>
+                            </tr>
+                        </thead>
+                        <tbody id="comparisonBody">
+                            <tr>
+                                <td colspan="5" class="placeholder">No data available yet</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Evaluation Section -->
+            <section class="card">
+                <h2>Detailed Evaluation</h2>
+                <div id="evaluationContent">
+                    <div class="evaluation-grid">
+                        <div class="eval-item">
+                            <h4>Best Overall Performance</h4>
+                            <p id="bestPerformance">Run test to see results</p>
+                        </div>
+                        <div class="eval-item">
+                            <h4>Most Secure</h4>
+                            <p id="mostSecure">Run test to see results</p>
+                        </div>
+                        <div class="eval-item">
+                            <h4>Fastest Execution</h4>
+                            <p id="fastest">Run test to see results</p>
+                        </div>
+                        <div class="eval-item">
+                            <h4>Most Efficient</h4>
+                            <p id="mostEfficient">Run test to see results</p>
+                        </div>
+                    </div>
+                    <div class="recommendations" id="recommendations">
+                        <h4>Recommendations</h4>
+                        <p>Run the performance test to get personalized recommendations.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="crypto-algorithms.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
